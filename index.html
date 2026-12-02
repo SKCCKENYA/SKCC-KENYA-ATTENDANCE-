@@ -28,21 +28,16 @@ button:disabled{opacity:.6}
 </head>
 <body>
 <div class="wrap">
-
-<!-- LOGO FOR GITHUB - Works ONLY if you upload a file named logo.png in the SAME GitHub folder -->
 <div class="logo-wrap"><img src="logo.png" alt="SKCC KENYA Logo"></div>
-
 <h1>✨ SKCC KENYA ✨</h1>
 <h2>SUNDAY ATTENDANCE<br>✅ I Am Present Today</h2>
 <h3>SUPERNATURAL KINGDOM COMMUNITY CHURCH – KENYA</h3>
 <p class="verse">LOVE • LIGHT • LIFE - MATTHEW 5:14 - 16</p>
-
 <div class="welcome">
 Welcome! Check-in in 10 seconds. This keeps your Membership <b>ACTIVE</b>. One check-in resets your Sundays Missed to 0.<br><br>
 <b>Rule: Miss 26 Sundays in a row = Auto INACTIVE / CANCELLED.</b> Check-in every Sunday to stay ACTIVE.<br><br>
 Today is Sunday. If you are in church OR watching online, check-in now.
 </div>
-
 <form id="checkinForm">
 <label>Your Phone / WhatsApp Number * — This Is Your Membership ID</label>
 <input type="tel" id="phone" required placeholder="+254 7XX XXX XXX">
@@ -58,9 +53,40 @@ Today is Sunday. If you are in church OR watching online, check-in now.
 </select>
 <label>Service Time</label>
 <select id="serviceTime" required>
-<option value="">Select Service Time</option><option>Sunday 9:00 AM – Main Service</option><option>Sunday 11:30 AM – Second Service</option><option>Online Service</option>
+<option value="">Select Service Time</option>
+<option>Sunday 9:00 AM – First Service</option>
+<option>Sunday 11:00 AM – Main Service</option>
+<option>Online Service</option>
 </select>
 <button type="submit" id="btn">✅ Check-In – I Am Present Today</button>
 </form>
-
-<div class="success" id="success
+<div class="success" id="successBox">
+<h2>✅ Thank you!</h2>
+<p id="successMsg">Your Sundays Missed is now 0. You are ACTIVE. See you next Sunday. God bless you!</p>
+</div>
+<div class="join">
+<b>Not Yet A Member?</b><br>Join SKCC KENYA first, then check-in every Sunday.<br>
+<a href="https://skcckenya.org/membership-form/" target="_blank">Join Membership →</a>
+</div>
+<div class="footer">
+SUPERNATURAL KINGDOM COMMUNITY CHURCH – KENYA<br>
+Nairobi +254 723 478 737 | Eldoret +254 721 877 600 | Chwele +254 703 818 445 | Nyakehomo +254 112 288 487
+</div>
+</div>
+<script>
+const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbz2Xaock_mgENBTDsrB3L8RgpUECdT9H2R93RGjLjcf7X4S_jhzLkFSpwhCbsa2gCZS/exec";
+document.getElementById('checkinForm').addEventListener('submit', async function(e){
+  e.preventDefault();
+  const btn = document.getElementById('btn');
+  btn.disabled = true; btn.textContent = "Recording... Please Wait...";
+  const data = { phone: document.getElementById('phone').value.trim(), name: document.getElementById('name').value.trim(), branch: document.getElementById('branch').value, attending: document.getElementById('attending').value, serviceTime: document.getElementById('serviceTime').value };
+  try {
+    await fetch(SCRIPT_URL, { method: 'POST', mode: 'no-cors', headers: {'Content-Type': 'application/json'}, body: JSON.stringify(data) });
+    document.getElementById('checkinForm').style.display = 'none';
+    document.getElementById('successMsg').textContent = "Thank you " + data.name + "! Your Sundays Missed is now 0. You are ACTIVE. See you next Sunday. God bless you!";
+    document.getElementById('successBox').style.display = 'block';
+  } catch(err) { alert("Check-in failed. Please try again."); btn.disabled = false; btn.textContent = "✅ Check-In – I Am Present Today"; }
+});
+</script>
+</body>
+</html>
