@@ -3,81 +3,64 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>SKCC KENYA - Sunday Attendance Check-In</title>
+<title>SKCC KENYA - Sunday Attendance</title>
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;background:#0f172a;color:#fff;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:16px}
-.card{background:#fff;color:#111;border-radius:20px;max-width:480px;width:100%;padding:24px;box-shadow:0 20px 40px rgba(0,0,0,.4)}
-.logo{text-align:center}.logo img{width:110px;height:110px;object-fit:contain}
-h1{text-align:center;font-size:28px;margin:8px 0 2px;color:#0f172a;letter-spacing:1px}
-p.sub{text-align:center;color:#555;margin:0 0 6px;font-size:14px;line-height:1.5}
-p.verse{text-align:center;color:#b45309;font-weight:bold;margin:0 0 18px;font-size:14px;letter-spacing:1px}
-label{font-weight:bold;font-size:14px;display:block;margin:14px 0 6px}
-input,select{width:100%;padding:13px;border:2px solid #e5e7eb;border-radius:12px;font-size:16px}
-button{width:100%;margin-top:20px;background:#f59e0b;color:#000;border:none;padding:15px;border-radius:12px;font-size:18px;font-weight:bold;cursor:pointer}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#ffffff;color:#111;}
+.wrap{width:100%;max-width:900px;margin:0 auto;padding:20px 16px;text-align:center;}
+.logo-wrap{background:#ffffff;padding:10px;border-radius:16px;}
+.logo-wrap img{width:220px;max-width:80%;height:auto;display:block;margin:0 auto;background:#ffffff;}
+h1{font-size:34px;margin:6px 0 2px;color:#111;}
+h2{font-size:24px;margin:2px 0;color:#b45309;}
+h3{font-size:16px;margin:4px 0;color:#111;}
+.verse{color:#b45309;font-weight:bold;font-size:13px;margin:4px 0 14px;}
+.welcome{background:#fff7ed;border:2px solid #f59e0b;border-radius:12px;padding:16px;font-size:15px;line-height:1.6;text-align:center;}
+label{font-weight:bold;font-size:15px;display:block;margin:18px 0 6px;text-align:left;}
+input,select{width:100%;padding:14px;border:2px solid #e5e7eb;border-radius:12px;font-size:17px;background:#fff;}
+button{width:100%;margin-top:24px;background:#16a34a;color:#fff;border:none;padding:17px;border-radius:12px;font-size:19px;font-weight:bold;cursor:pointer;}
 button:disabled{opacity:.6}
-.success{display:none;background:#dcfce7;border:2px solid #22c55e;padding:16px;border-radius:12px;text-align:center;margin-top:16px}
-.success h2{color:#15803d;margin:0} .success p{color:#333}
-.footer{text-align:center;font-size:12px;color:#888;margin-top:14px}
+.success{display:none;background:#dcfce7;border:2px solid #22c55e;padding:16px;border-radius:12px;text-align:center;margin-top:16px;}
+.success h2{color:#15803d;margin:0}
+.join{text-align:center;margin-top:22px;background:#f8fafc;border-radius:12px;padding:16px;}
+.join a{display:inline-block;margin-top:8px;background:#0f172a;color:#fff;padding:12px 20px;border-radius:10px;text-decoration:none;font-weight:bold;}
+.footer{text-align:center;font-size:13px;color:#555;margin-top:16px;line-height:1.6;}
 </style>
 </head>
 <body>
-<div class="card">
-<div class="logo"><img src="logo.png" alt=""></div>
-<h1>SKCC KENYA 🇰🇪</h1>
-<p class="sub">Sunday Attendance Check-In<br>SUPERNATURAL KINGDOM COMMUNITY CHURCH - KENYA</p>
+<div class="wrap">
+
+<!-- LOGO FOR GITHUB - Works ONLY if you upload a file named logo.png in the SAME GitHub folder -->
+<div class="logo-wrap"><img src="logo.png" alt="SKCC KENYA Logo"></div>
+
+<h1>✨ SKCC KENYA ✨</h1>
+<h2>SUNDAY ATTENDANCE<br>✅ I Am Present Today</h2>
+<h3>SUPERNATURAL KINGDOM COMMUNITY CHURCH – KENYA</h3>
 <p class="verse">LOVE • LIGHT • LIFE - MATTHEW 5:14 - 16</p>
+
+<div class="welcome">
+Welcome! Check-in in 10 seconds. This keeps your Membership <b>ACTIVE</b>. One check-in resets your Sundays Missed to 0.<br><br>
+<b>Rule: Miss 26 Sundays in a row = Auto INACTIVE / CANCELLED.</b> Check-in every Sunday to stay ACTIVE.<br><br>
+Today is Sunday. If you are in church OR watching online, check-in now.
+</div>
+
 <form id="checkinForm">
-<label>Full Name *</label>
-<input type="text" id="name" required placeholder="e.g. Bishop Stephen Mwangi">
-<label>Phone Number *</label>
-<input type="tel" id="phone" required placeholder="e.g. 0721877600">
-<label>Select Branch *</label>
+<label>Your Phone / WhatsApp Number * — This Is Your Membership ID</label>
+<input type="tel" id="phone" required placeholder="+254 7XX XXX XXX">
+<label>Your Full Name *</label>
+<input type="text" id="name" required placeholder="Maroa Mariam Nyahiri">
+<label>Which Branch Are You Attending Today? *</label>
 <select id="branch" required>
-<option value="">Select Branch</option>
-<option>Nairobi Church</option>
-<option>Eldoret Church</option>
-<option>Chwele Church</option>
-<option>Nyakehomo Church</option>
-<option>Other</option>
+<option value="">Select Branch</option><option>Nairobi Headquarters</option><option>Eldoret Church</option><option>Chwele Church</option><option>Nyakehomo Church</option><option>Other</option>
 </select>
-<label>Are You In Church Today? *</label>
+<label>How Are You Attending Today? *</label>
 <select id="attending" required>
-<option value="">Select</option>
-<option value="In Church">✅ In Church</option>
-<option value="Online">📱 Online</option>
-<option value="Absent">❌ Absent</option>
+<option value="">Select</option><option>In Church – Present Physically</option><option>Online – Watching Online</option><option>Absent</option>
 </select>
-<button type="submit" id="btn">✅ CHECK-IN NOW</button>
+<label>Service Time</label>
+<select id="serviceTime" required>
+<option value="">Select Service Time</option><option>Sunday 9:00 AM – Main Service</option><option>Sunday 11:30 AM – Second Service</option><option>Online Service</option>
+</select>
+<button type="submit" id="btn">✅ Check-In – I Am Present Today</button>
 </form>
-<div class="success" id="successBox">
-<h2>✅ CHECKED-IN!</h2>
-<p id="successMsg">God Bless You! Your attendance has been recorded.</p>
-<p style="font-size:13px;color:#666">Your Sundays Missed count has been reset to 0 in the Church System.</p>
-</div>
-<div class="footer">SUPERNATURAL KINGDOM COMMUNITY CHURCH - KENYA • skcckenya23@gmail.com</div>
-</div>
-<script>
-const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbz2Xaock_mgENBTDsrB3L8RgpUECdT9H2R93RGjLjcf7X4S_jhzLkFSpwhCbsa2gCZS/exec";
-document.getElementById('checkinForm').addEventListener('submit', async function(e){
-  e.preventDefault();
-  const btn = document.getElementById('btn');
-  btn.disabled = true; btn.textContent = "Recording... Please Wait...";
-  const data = {
-    name: document.getElementById('name').value.trim(),
-    phone: document.getElementById('phone').value.trim(),
-    branch: document.getElementById('branch').value,
-    attending: document.getElementById('attending').value
-  };
-  try {
-    await fetch(SCRIPT_URL, { method: 'POST', mode: 'no-cors', headers: {'Content-Type': 'application/json'}, body: JSON.stringify(data) });
-    document.getElementById('checkinForm').style.display = 'none';
-    document.getElementById('successMsg').textContent = "God Bless You " + data.name + "! Your attendance has been recorded.";
-    document.getElementById('successBox').style.display = 'block';
-  } catch(err) {
-    alert("Check-in failed. Please try again or WhatsApp the church.");
-    btn.disabled = false; btn.textContent = "✅ CHECK-IN NOW";
-  }
-});
-</script>
-</body>
-</html>
+
+<div class="success" id="success
