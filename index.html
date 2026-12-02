@@ -7,8 +7,8 @@
 <style>
 *{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;background:#0f172a;color:#fff;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:16px}
 .card{background:#fff;color:#111;border-radius:20px;max-width:480px;width:100%;padding:24px;box-shadow:0 20px 40px rgba(0,0,0,.4)}
-.logo{text-align:center}.logo img{width:90px;height:90px;object-fit:cover;border-radius:50%;border:4px solid #f59e0b}
-h1{text-align:center;font-size:22px;margin:10px 0 2px} p.sub{text-align:center;color:#666;margin:0 0 18px;font-size:14px}
+.logo{text-align:center}.logo img{width:130px;height:130px;object-fit:contain}
+h1{text-align:center;font-size:26px;margin:10px 0 2px;color:#0f172a} p.sub{text-align:center;color:#666;margin:0 0 18px;font-size:14px;line-height:1.5}
 label{font-weight:bold;font-size:14px;display:block;margin:14px 0 6px}
 input,select{width:100%;padding:13px;border:2px solid #e5e7eb;border-radius:12px;font-size:16px}
 button{width:100%;margin-top:20px;background:#f59e0b;color:#000;border:none;padding:15px;border-radius:12px;font-size:18px;font-weight:bold;cursor:pointer}
@@ -20,18 +20,22 @@ button:disabled{opacity:.6}
 </head>
 <body>
 <div class="card">
-<div class="logo"><img src="https://i.imgur.com/8QZ5X8p.png" alt="SKCC"></div>
-<h1>SKCC KENYA 🇰🇪</h1>
-<p class="sub">Sunday Attendance Check-In<br>SUPERNATURAL KINGDOM COMMUNITY CHURCH - KENYA</p>
+<div class="logo"><img src="logo.png" alt="SKCC KENYA - LOVE LIGHT LIFE"></div>
+<h1>SKCC KENYA</h1>
+<p class="sub">Sunday Attendance Check-In<br><b>SUPERNATURAL KINGDOM COMMUNITY CHURCH - KENYA</b><br><b>LOVE • LIGHT • LIFE</b></p>
 <form id="checkinForm">
 <label>Full Name *</label>
 <input type="text" id="name" required placeholder="e.g. Bishop Stephen Mwangi">
 <label>Phone Number *</label>
 <input type="tel" id="phone" required placeholder="e.g. 0721877600">
-<label>Branch *</label>
+<label>Select Branch *</label>
 <select id="branch" required>
 <option value="">Select Branch</option>
-<option>Nairobi</option><option>Mombasa</option><option>Kisumu</option><option>Nakuru</option><option>Eldoret</option><option>Thika</option><option>Other</option>
+<option>Nairobi Church</option>
+<option>Eldoret Church</option>
+<option>Chwele Church</option>
+<option>Nyakehomo Church</option>
+<option>Other</option>
 </select>
 <label>Are You In Church Today? *</label>
 <select id="attending" required>
@@ -62,12 +66,7 @@ document.getElementById('checkinForm').addEventListener('submit', async function
     attending: document.getElementById('attending').value
   };
   try {
-    await fetch(SCRIPT_URL, {
-      method: 'POST',
-      mode: 'no-cors',
-      headers: {'Content-Type': 'application/json'},
-      body: JSON.stringify(data)
-    });
+    await fetch(SCRIPT_URL, { method: 'POST', mode: 'no-cors', headers: {'Content-Type': 'application/json'}, body: JSON.stringify(data) });
     document.getElementById('checkinForm').style.display = 'none';
     document.getElementById('successMsg').textContent = "God Bless You " + data.name + "! Your attendance has been recorded.";
     document.getElementById('successBox').style.display = 'block';
