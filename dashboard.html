@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SKCC KENYA - Dashboard</title>
+<style>
+*{box-sizing:border-box} body{margin:0;font-family:Arial,sans-serif;background:#ffffff;color:#111;text-align:center;padding:16px}
+h1{font-size:26px;margin:0} h2{font-size:14px;color:#b45309;margin:4px 0 16px}
+.box{background:#0f172a;color:#fff;border-radius:20px;padding:22px;margin-bottom:12px}
+.box b{font-size:64px;display:block;line-height:1} .box span{font-size:16px;color:#cbd5e1}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.card{border-radius:20px;padding:18px} .card b{font-size:48px;display:block;line-height:1} .card span{font-size:13px;font-weight:bold}
+.first{background:#fff7ed;border:3px solid #f59e0b} .main{background:#dcfce7;border:3px solid #22c55e} .online{background:#dbeafe;border:3px solid #3b82f6}
+button{width:100%;margin-top:16px;background:#16a34a;color:#fff;border:none;padding:18px;border-radius:14px;font-size:20px;font-weight:bold}
+.small{font-size:12px;color:#666;margin-top:10px}
+</style>
+</head>
+<body>
+<h1>✨ SKCC KENYA ✨</h1>
+<h2>PASTOR'S DASHBOARD - TODAY <span id="dateLabel">...</span></h2>
+<div class="box"><b id="total">0</b><span>TOTAL TODAY</span></div>
+<div class="row">
+<div class="card first"><b id="first">0</b><span>First Service<br>9:00 AM</span></div>
+<div class="card main"><b id="main">0</b><span>Main Service<br>11:00 AM</span></div>
+</div>
+<div class="card online" style="margin-top:12px;"><b id="online">0</b><span>Online</span></div>
+<button onclick="loadData()">🔄 REFRESH NOW</button>
+<p class="small">Auto-refreshes every 30 seconds.<br>Private - For Pastors Only.</p>
+<script>
+const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbz2Xaock_mgENBTDsrB3L8RgpUECdT9H2R93RGjLjcf7X4S_jhzLkFSpwhCbsa2gCZS/exec";
+async function loadData(){
+  try{
+    const res = await fetch(SCRIPT_URL);
+    const d = await res.json();
+    document.getElementById('dateLabel').textContent = d.date;
+    document.getElementById('total').textContent = d.total;
+    document.getElementById('first').textContent = d.first;
+    document.getElementById('main').textContent = d.main;
+    document.getElementById('online').textContent = d.online;
+  }catch(e){ document.getElementById('dateLabel').textContent = "Check Internet / Script Not Updated"; }
+}
+loadData(); setInterval(loadData, 30000);
+</script>
+</body>
+</html>
