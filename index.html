@@ -3,52 +3,68 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>SKCC KENYA - Sunday Check-In</title>
+<title>SKCC KENYA - Sunday Attendance Check-In</title>
 <style>
-*{box-sizing:border-box} body{margin:0;font-family:Arial,sans-serif;background:#fff7ed;color:#111;padding:16px}
-.box{max-width:500px;margin:0 auto;background:#fff;border-radius:20px;padding:22px;box-shadow:0 2px 12px rgba(0,0,0,.08);text-align:center}
-h1{font-size:26px;margin:0} p{color:#555;font-size:14px}
-label{display:block;text-align:left;font-weight:bold;margin:14px 0 6px;font-size:14px}
-input,select{width:100%;padding:14px;border:2px solid #ddd;border-radius:12px;font-size:16px}
-button{width:100%;margin-top:18px;background:#16a34a;color:#fff;border:none;padding:16px;border-radius:14px;font-size:18px;font-weight:bold}
-#msg{margin-top:12px;font-weight:bold}
+*{box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#f5f0e8;margin:0;padding:20px;display:flex;justify-content:center}
+.card{background:#fffdf7;width:100%;max-width:520px;border-radius:20px;padding:28px;box-shadow:0 10px 30px rgba(0,0,0,.1);text-align:center}
+h1{color:#1a365d;margin:0;font-size:32px}
+.subtitle{font-weight:bold;letter-spacing:1px;margin:10px 0 2px}
+.verse{color:#d97706;font-weight:bold;letter-spacing:1px;margin:8px 0 4px;font-size:14px}
+.checkin-title{font-weight:bold;font-size:18px;margin:2px 0 20px}
+label{display:block;text-align:left;font-weight:bold;margin:14px 0 6px}
+input,select{width:100%;padding:14px;border:1.5px solid #ddd;border-radius:12px;font-size:16px;background:#fff}
+button{width:100%;padding:16px;background:#16a34a;color:#fff;border:none;border-radius:12px;font-size:18px;font-weight:bold;margin-top:22px;cursor:pointer}
+small{color:#666;display:block;margin-top:12px}
+.success{display:none;background:#dcfce7;padding:16px;border-radius:12px;margin-top:15px;font-weight:bold}
 </style>
 </head>
 <body>
-<div class="box">
+<div class="card">
 <h1>✨ SKCC KENYA ✨</h1>
-<p>SUPERNATURAL KINGDOM COMMUNITY CHURCH - KENYA<br><b>Sunday Attendance Check-In</b></p>
+<div class="subtitle">SUPERNATURAL KINGDOM COMMUNITY CHURCH - KENYA</div>
+<div class="verse">LOVE • LIGHT • LIFE - MATTHEW 5:14 - 16</div>
+<div class="checkin-title">Sunday Attendance Check-In</div>
+
+<div id="formBox">
 <label>Full Name</label>
 <input id="name" placeholder="e.g. Maroa Mariam">
 <label>Phone Number</label>
-<input id="phone" placeholder="e.g. 0712345678">
+<input id="phone" placeholder="e.g. 0700000000">
 <label>Branch</label>
-<select id="branch"><option>Nairobi</option><option>Mombasa</option><option>Kisumu</option><option>Nakuru</option><option>Eldoret</option><option>Other</option></select>
-<label>How Are You Attending?</label>
-<select id="attending" onchange="checkAtt()"><option>In Church</option><option>Online</option></select>
-<label>Service Time</label>
-<select id="service"><option>Sunday 9:00 AM – First Service</option><option>Sunday 11:00 AM – Main Service</option><option>Sunday Online Service</option></select>
-<button onclick="submitForm()">✅ CHECK-IN NOW</button>
-<div id="msg"></div>
-<p style="font-size:12px;">Please check-in once per Sunday. God Bless You!</p>
+<select id="branch">
+<option>Nairobi Church</option>
+<option>Eldoret Church</option>
+<option>Chwele Church</option>
+<option>Nyakehomo Church</option>
+<option>Other</option>
+</select>
+<label>Service</label>
+<select id="service">
+<option>1st Service</option>
+<option>2nd Service</option>
+<option>3rd Service</option>
+<option>Midweek Service</option>
+</select>
+<button onclick="checkin()">✅ CHECK-IN NOW</button>
+<small>Please check-in once per Sunday. God Bless You!</small>
+</div>
+<div id="success" class="success"></div>
 </div>
 <script>
-const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbz2Xaock_mgENBTDsrB3L8RgpUECdT9H2R93RGjLjcf7X4S_jhzLkFSpwhCbsa2gCZS/exec";
-function checkAtt(){
-  const a=document.getElementById('attending').value;
-  const s=document.getElementById('service');
-  if(a==="Online"){ s.value="Sunday Online Service"; }
-}
-async function submitForm(){
-  const name=document.getElementById('name').value.trim();
-  const phone=document.getElementById('phone').value.trim();
-  if(!name||!phone){ document.getElementById('msg').textContent="Please enter Name and Phone"; return; }
-  document.getElementById('msg').textContent="Checking you in... Please wait";
-  try{
-    await fetch(SCRIPT_URL,{method:"POST",mode:"no-cors",headers:{"Content-Type":"application/json"},body:JSON.stringify({name:name,phone:phone,branch:document.getElementById('branch').value,attending:document.getElementById('attending').value,serviceTime:document.getElementById('service').value})});
-    document.getElementById('msg').textContent="✅ Welcome "+name+"! You are CHECKED-IN. God Bless You!";
-    document.getElementById('name').value=""; document.getElementById('phone').value="";
-  }catch(e){ document.getElementById('msg').textContent="Error. Try again."; }
+function checkin(){
+let n=document.getElementById('name').value.trim();
+let p=document.getElementById('phone').value.trim();
+let b=document.getElementById('branch').value;
+let s=document.getElementById('service').value;
+if(!n||!p){alert('Please enter Name and Phone');return;}
+let data=JSON.parse(localStorage.getItem('skcc_attendance')||'[]');
+data.push({name:n,phone:p,branch:b,service:s,date:new Date().toLocaleDateString(),time:new Date().toLocaleTimeString()});
+localStorage.setItem('skcc_attendance',JSON.stringify(data));
+document.getElementById('formBox').style.display='none';
+let succ=document.getElementById('success');
+succ.style.display='block';
+succ.innerHTML='✅ Welcome '+n+'!<br>You are checked in at '+b+' - '+s+'<br>God Bless You!';
 }
 </script>
 </body>
