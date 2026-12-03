@@ -3,90 +3,53 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>SKCC KENYA - Sunday Attendance</title>
+<title>SKCC KENYA - Sunday Check-In</title>
 <style>
-*{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;background:#ffffff;color:#111;}
-.wrap{width:100%;max-width:900px;margin:0 auto;padding:20px 16px;text-align:center;}
-.logo-wrap{background:#ffffff;padding:10px;border-radius:16px;}
-.logo-wrap img{width:220px;max-width:80%;height:auto;display:block;margin:0 auto;background:#ffffff;}
-h1{font-size:34px;margin:6px 0 2px;color:#111;}
-h2{font-size:24px;margin:2px 0;color:#b45309;}
-h3{font-size:16px;margin:4px 0;color:#111;}
-.verse{color:#b45309;font-weight:bold;font-size:13px;margin:4px 0 14px;}
-.welcome{background:#fff7ed;border:2px solid #f59e0b;border-radius:12px;padding:16px;font-size:15px;line-height:1.6;text-align:center;}
-label{font-weight:bold;font-size:15px;display:block;margin:18px 0 6px;text-align:left;}
-input,select{width:100%;padding:14px;border:2px solid #e5e7eb;border-radius:12px;font-size:17px;background:#fff;}
-button{width:100%;margin-top:24px;background:#16a34a;color:#fff;border:none;padding:17px;border-radius:12px;font-size:19px;font-weight:bold;cursor:pointer;}
-button:disabled{opacity:.6}
-.success{display:none;background:#dcfce7;border:2px solid #22c55e;padding:16px;border-radius:12px;text-align:center;margin-top:16px;}
-.success h2{color:#15803d;margin:0}
-.join{text-align:center;margin-top:22px;background:#f8fafc;border-radius:12px;padding:16px;}
-.join a{display:inline-block;margin-top:8px;background:#0f172a;color:#fff;padding:12px 20px;border-radius:10px;text-decoration:none;font-weight:bold;}
-.footer{text-align:center;font-size:13px;color:#555;margin-top:16px;line-height:1.6;}
+*{box-sizing:border-box} body{margin:0;font-family:Arial,sans-serif;background:#fff7ed;color:#111;padding:16px}
+.box{max-width:500px;margin:0 auto;background:#fff;border-radius:20px;padding:22px;box-shadow:0 2px 12px rgba(0,0,0,.08);text-align:center}
+h1{font-size:26px;margin:0} p{color:#555;font-size:14px}
+label{display:block;text-align:left;font-weight:bold;margin:14px 0 6px;font-size:14px}
+input,select{width:100%;padding:14px;border:2px solid #ddd;border-radius:12px;font-size:16px}
+button{width:100%;margin-top:18px;background:#16a34a;color:#fff;border:none;padding:16px;border-radius:14px;font-size:18px;font-weight:bold}
+#msg{margin-top:12px;font-weight:bold}
 </style>
 </head>
 <body>
-<div class="wrap">
-<div class="logo-wrap"><img src="logo.png" alt="SKCC KENYA Logo"></div>
+<div class="box">
 <h1>✨ SKCC KENYA ✨</h1>
-<h2>SUNDAY ATTENDANCE<br>✅ I Am Present Today</h2>
-<h3>SUPERNATURAL KINGDOM COMMUNITY CHURCH – KENYA</h3>
-<p class="verse">LOVE • LIGHT • LIFE - MATTHEW 5:14 - 16</p>
-<div class="welcome">
-Welcome! Check-in in 10 seconds. This keeps your Membership <b>ACTIVE</b>. One check-in resets your Sundays Missed to 0.<br><br>
-<b>Rule: Miss 26 Sundays in a row = Auto INACTIVE / CANCELLED.</b> Check-in every Sunday to stay ACTIVE.<br><br>
-Today is Sunday. If you are in church OR watching online, check-in now.
-</div>
-<form id="checkinForm">
-<label>Your Phone / WhatsApp Number * — This Is Your Membership ID</label>
-<input type="tel" id="phone" required placeholder="+254 7XX XXX XXX">
-<label>Your Full Name *</label>
-<input type="text" id="name" required placeholder="Maroa Mariam Nyahiri">
-<label>Which Branch Are You Attending Today? *</label>
-<select id="branch" required>
-<option value="">Select Branch</option><option>Nairobi Headquarters</option><option>Eldoret Church</option><option>Chwele Church</option><option>Nyakehomo Church</option><option>Other</option>
-</select>
-<label>How Are You Attending Today? *</label>
-<select id="attending" required>
-<option value="">Select</option><option>In Church – Present Physically</option><option>Online – Watching Online</option><option>Absent</option>
-</select>
+<p>SUPERNATURAL KINGDOM COMMUNITY CHURCH<br><b>Sunday Attendance Check-In</b></p>
+<label>Full Name</label>
+<input id="name" placeholder="e.g. Maroa Mariam">
+<label>Phone Number</label>
+<input id="phone" placeholder="e.g. 0712345678">
+<label>Branch</label>
+<select id="branch"><option>Nairobi</option><option>Mombasa</option><option>Kisumu</option><option>Nakuru</option><option>Eldoret</option><option>Other</option></select>
+<label>How Are You Attending?</label>
+<select id="attending" onchange="checkAtt()"><option>In Church</option><option>Online</option></select>
 <label>Service Time</label>
-<select id="serviceTime" required>
-<option value="">Select Service Time</option>
-<option>Sunday 9:00 AM – First Service</option>
-<option>Sunday 11:00 AM – Main Service</option>
-<option>Online Service</option>
-</select>
-<button type="submit" id="btn">✅ Check-In – I Am Present Today</button>
-</form>
-<div class="success" id="successBox">
-<h2>✅ Thank you!</h2>
-<p id="successMsg">Your Sundays Missed is now 0. You are ACTIVE. See you next Sunday. God bless you!</p>
-</div>
-<div class="join">
-<b>Not Yet A Member?</b><br>Join SKCC KENYA first, then check-in every Sunday.<br>
-<a href="https://skcckenya.org/membership-form/" target="_blank">Join Membership →</a>
-</div>
-<div class="footer">
-SUPERNATURAL KINGDOM COMMUNITY CHURCH – KENYA<br>
-Nairobi +254 723 478 737 | Eldoret +254 721 877 600 | Chwele +254 703 818 445 | Nyakehomo +254 112 288 487
-</div>
+<select id="service"><option>Sunday 9:00 AM – First Service</option><option>Sunday 11:00 AM – Main Service</option><option>Sunday Online Service</option></select>
+<button onclick="submitForm()">✅ CHECK-IN NOW</button>
+<div id="msg"></div>
+<p style="font-size:12px;">Please check-in once per Sunday. God Bless You!</p>
 </div>
 <script>
 const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbz2Xaock_mgENBTDsrB3L8RgpUECdT9H2R93RGjLjcf7X4S_jhzLkFSpwhCbsa2gCZS/exec";
-document.getElementById('checkinForm').addEventListener('submit', async function(e){
-  e.preventDefault();
-  const btn = document.getElementById('btn');
-  btn.disabled = true; btn.textContent = "Recording... Please Wait...";
-  const data = { phone: document.getElementById('phone').value.trim(), name: document.getElementById('name').value.trim(), branch: document.getElementById('branch').value, attending: document.getElementById('attending').value, serviceTime: document.getElementById('serviceTime').value };
-  try {
-    await fetch(SCRIPT_URL, { method: 'POST', mode: 'no-cors', headers: {'Content-Type': 'application/json'}, body: JSON.stringify(data) });
-    document.getElementById('checkinForm').style.display = 'none';
-    document.getElementById('successMsg').textContent = "Thank you " + data.name + "! Your Sundays Missed is now 0. You are ACTIVE. See you next Sunday. God bless you!";
-    document.getElementById('successBox').style.display = 'block';
-  } catch(err) { alert("Check-in failed. Please try again."); btn.disabled = false; btn.textContent = "✅ Check-In – I Am Present Today"; }
-});
+function checkAtt(){
+  const a=document.getElementById('attending').value;
+  const s=document.getElementById('service');
+  if(a==="Online"){ s.value="Sunday Online Service"; }
+}
+async function submitForm(){
+  const name=document.getElementById('name').value.trim();
+  const phone=document.getElementById('phone').value.trim();
+  if(!name||!phone){ document.getElementById('msg').textContent="Please enter Name and Phone"; return; }
+  document.getElementById('msg').textContent="Checking you in... Please wait";
+  try{
+    await fetch(SCRIPT_URL,{method:"POST",mode:"no-cors",headers:{"Content-Type":"application/json"},body:JSON.stringify({name:name,phone:phone,branch:document.getElementById('branch').value,attending:document.getElementById('attending').value,serviceTime:document.getElementById('service').value})});
+    document.getElementById('msg').textContent="✅ Welcome "+name+"! You are CHECKED-IN. God Bless You!";
+    document.getElementById('name').value=""; document.getElementById('phone').value="";
+  }catch(e){ document.getElementById('msg').textContent="Error. Try again."; }
+}
 </script>
 </body>
 </html>
