@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SKCC KENYA - Members</title>
+<style>
+*{box-sizing:border-box} body{margin:0;font-family:Arial,sans-serif;background:#f8fafc;padding:16px;text-align:center}
+h1{font-size:24px;margin:0} p{color:#555;font-size:13px}
+input{width:100%;padding:14px;border:2px solid #ddd;border-radius:12px;font-size:16px;margin:12px 0}
+table{width:100%;background:#fff;border-collapse:collapse;font-size:14px;text-align:left;border-radius:12px;overflow:hidden}
+th,td{padding:10px;border-bottom:1px solid #eee} th{background:#0f172a;color:#fff}
+button{width:100%;background:#16a34a;color:#fff;border:none;padding:14px;border-radius:12px;font-size:16px;font-weight:bold;margin-bottom:12px}
+</style>
+</head>
+<body>
+<h1>✨ SKCC KENYA ✨</h1>
+<p>MEMBERS LIST - ACTIVE / INACTIVE</p>
+<button onclick="loadMembers()">🔄 REFRESH MEMBERS</button>
+<input id="search" placeholder="Search name or phone..." onkeyup="filterList()">
+<table><thead><tr><th>Name</th><th>Phone</th><th>Missed</th><th>Status</th></tr></thead><tbody id="list"><tr><td colspan="4" style="text-align:center;">Loading...</td></tr></tbody></table>
+<script>
+const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbz2Xaock_mgENBTDsrB3L8RgpUECdT9H2R93RGjLjcf7X4S_jhzLkFSpwhCbsa2gCZS/exec";
+let allMembers=[];
+async function loadMembers(){
+  try{
+    const res = await fetch(SCRIPT_URL+"?action=members");
+    const d = await res.json();
+    allMembers = d.members || [];
+    showList(allMembers);
+  }catch(e){ document.getElementById('list').innerHTML='<tr><td colspan="4" style="text-align:center;">Failed. Update Script first.</td></tr>'; }
+}
+function showList(arr){
+  document.getElementById('list').innerHTML = arr.map(m=>`<tr><td>${m.name}</td><td>${m.phone}</td><td>${m.missed}</td><td>${m.status}</td></tr>`).join('') || '<tr><td colspan="4" style="text-align:center;">No members yet</td></tr>';
+}
+function filterList(){
+  const q=document.getElementById('search').value.toLowerCase();
+  showList(allMembers.filter(m=> (m.name+" "+m.phone).toLowerCase().includes(q)));
+}
+loadMembers();
+</script>
+</body>
+</html>
