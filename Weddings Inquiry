@@ -14,20 +14,20 @@ body{margin:0;background:#fff;padding:0}
 .card{background:#fff;width:100%;border-radius:22px;padding:18px}
 .center{text-align:center}
 .sec{padding:18px;border-radius:18px;margin-top:20px}
-.sec-orange{background:#ffedd5}.sec-green{background:#dcfce7}.sec-pink{background:#fce7f3}.sec-blue{background:#dbeafe}.sec-purple{background:#f3e8ff}.sec-yellow{background:#fef9c3}.sec-teal{background:#ccfbf1}.sec-rose{background:#ffe4e6}
+.sec-green{background:#dcfce7}.sec-pink{background:#fce7f3}.sec-blue{background:#dbeafe}.sec-purple{background:#f3e8ff}.sec-yellow{background:#fef9c3}.sec-teal{background:#ccfbf1}.sec-rose{background:#ffe4e6}
 h2{padding:14px;border-radius:14px;font-size:18px;margin:0 0 14px;color:#fff;text-align:center}
-.s-orange{background:#ea580c}.s-green{background:#16a34a}.s-pink{background:#db2777}.s-blue{background:#2563eb}.s-purple{background:#9333ea}.s-yellow{background:#ca8a04}.s-teal{background:#0d9488}.s-rose{background:#be123c}
+.s-green{background:#16a34a}.s-pink{background:#db2777}.s-blue{background:#2563eb}.s-purple{background:#9333ea}.s-yellow{background:#ca8a04}.s-teal{background:#0d9488}.s-rose{background:#be123c}
 label{display:block;font-weight:bold;margin:14px 0 6px;font-size:14px}
 input,select,textarea{width:100%;padding:13px;border:1.5px solid #ddd;border-radius:10px;font-size:15px;background:#ffffff}
 textarea{min-height:90px}
-.btn{display:block;text-align:center;background:#16a34a;color:#fff;padding:17px;border-radius:12px;text-decoration:none;font-weight:bold;font-size:18px;margin:16px 0}
 .btn2{display:block;text-align:center;background:#fff;color:#065f46;padding:13px;border-radius:12px;text-decoration:none;font-weight:bold;margin:8px 0}
 .branch{background:#ffffff;border-radius:14px;padding:14px;margin:12px 0}
 .branch a{color:#065f46;font-weight:bold;text-decoration:none}
 button{width:100%;padding:17px;background:#ea580c;color:#fff;border:none;border-radius:12px;font-size:18px;font-weight:bold;margin-top:20px;cursor:pointer}
 .note{font-size:13px;color:#666;text-align:center}
-.footer{background:#111827;color:#fff;padding:20px;text-align:center;border-radius:18px;margin-top:20px;line-height:1.8;font-size:14px}
-.footer a{color:#fbbf24;text-decoration:none;font-weight:bold}
+.footer{background:linear-gradient(180deg,#065f46,#059669,#10b981);color:#fff;padding:24px 16px;text-align:center;border-radius:18px;margin-top:24px;line-height:1.9;font-size:14px;border:3px solid #fbbf24}
+.footer a{color:#fef08a;text-decoration:none;font-weight:bold}
+.footer .gold{color:#fef08a;font-weight:bold}
 </style>
 </head>
 <body>
@@ -116,7 +116,7 @@ Government Fees Are Paid On eCitizen Directly. Confirm Amount On eCitizen Before
 <h2 class="s-rose">💍 Wedding Inquiry Form 💍</h2>
 <p class="center"><b>Start Now – Inquire Today, Don’t Wait For 21 Days + 3 Sundays</b></p>
 <form action="https://formsubmit.co/info@skcckenya.org" method="POST">
-<input type="hidden" name="_cc" value="skcckenya23@gmail.com">
+<input type="hidden" name="_cc" value="bishop@skcckenya.org,skcckenya23@gmail.com">
 <input type="hidden" name="_subject" value="💍 NEW SKCC KENYA Wedding Inquiry">
 <input type="hidden" name="_template" value="table">
 <input type="hidden" name="_captcha" value="false">
@@ -152,7 +152,7 @@ Government Fees Are Paid On eCitizen Directly. Confirm Amount On eCitizen Before
 <label>Proposed Wedding Date *</label><input type="date" name="Proposed_Wedding_Date" required>
 <label>Do You Have Parental Blessing / Consent?</label><select name="Parental_Blessing" required><option value="">— Select —</option><option>Yes — We have our parents’ blessing / consent</option><option>Yes — One Family Only</option><option>No — Not Yet</option><option>Parents Deceased / Unavailable</option></select>
 <label>GROOM * Which Branch Are You Applying To?</label><select name="Groom_Branch" required><option value="">— Select Branch —</option><option>Nairobi Headquarters</option><option>Eldoret Church</option><option>Chwele Church</option><option>Nyakehomo Church</option><option>Other</option></select>
-<label>How Did You Find Us?</label><select name="How_Did_You_Find_Us"><option>SKCC KENYA Church Member</option><option>Friend / Family</option><option>WhatsApp / Facebook</option><option>Church Visit</option><option>Other</option></select>
+<label>How Did You Find Us?</label><select name="How_Did_You_Find_Us"><option>SKCC KENYA Church Member</option><option>Friend / Family</option><option>WhatsApp / Facebook</option><option>SKCC KENYA YouTube</option><option>SKCC KENYA Linktree (Litr.ee)</option><option>SKCC KENYA Website</option><option>Church Visit</option><option>Other</option></select>
 <label>Tell Us About Your Wedding / Questions *</label><textarea name="Message" placeholder="Tell us about your wedding, your story, your questions..." required></textarea>
 
 <button type="submit">Submit 💍</button>
@@ -161,7 +161,8 @@ Government Fees Are Paid On eCitizen Directly. Confirm Amount On eCitizen Before
 </div>
 
 <div class="footer">
-<b>SUPERNATURAL KINGDOM COMMUNITY CHURCH – KENYA</b><br>
+<b>✨ SUPERNATURAL KINGDOM COMMUNITY CHURCH – KENYA ✨</b><br>
+<span class="gold">LOVE • LIGHT • LIFE - MATTHEW 5:14-16</span><br><br>
 Nairobi: 📞 <a href="tel:+254723478737">+254 723 478 737</a> | 💬 <a href="https://wa.me/254723478737">WhatsApp</a><br>
 Eldoret: 📞 <a href="tel:+254721877600">+254 721 877 600</a> | 💬 <a href="https://wa.me/254721877600">WhatsApp</a><br>
 Chwele: 📞 <a href="tel:+254703818445">+254 703 818 445</a> | 💬 <a href="https://wa.me/254703818445">WhatsApp</a><br>
