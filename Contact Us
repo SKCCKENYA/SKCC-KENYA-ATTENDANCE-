@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SKCC KENYA - Contact Us</title>
+<style>
+*{box-sizing:border-box;font-family:Arial,sans-serif}
+body{margin:0;background:#fff;padding:0}
+.top{background:linear-gradient(180deg,#1e3a8a,#2563eb,#60a5fa);color:#fff;padding:36px 16px;text-align:center}
+.top h1{margin:0;font-size:32px}
+.top .sub{font-weight:bold;letter-spacing:1px;margin:8px 0}
+.top .verse{color:#fef08a;font-weight:bold;font-size:15px;margin:12px 0;line-height:1.6}
+.wrap{padding:14px}
+.card{background:#fff;width:100%;border-radius:22px;padding:18px}
+.center{text-align:center}
+.sec{padding:18px;border-radius:18px;margin-top:20px}
+.sec-blue{background:#dbeafe}.sec-green{background:#dcfce7}.sec-orange{background:#ffedd5}.sec-pink{background:#fce7f3}.sec-yellow{background:#fef9c3}.sec-purple{background:#f3e8ff}.sec-teal{background:#ccfbf1}.sec-rose{background:#ffe4e6}
+h2{padding:14px;border-radius:14px;font-size:18px;margin:0 0 14px;color:#fff;text-align:center}
+.s-blue{background:#2563eb}.s-green{background:#16a34a}.s-orange{background:#ea580c}.s-pink{background:#db2777}.s-yellow{background:#ca8a04}.s-purple{background:#9333ea}.s-teal{background:#0d9488}.s-rose{background:#be123c}
+label{display:block;font-weight:bold;margin:14px 0 6px;font-size:14px}
+input,select,textarea{width:100%;padding:13px;border:1.5px solid #ddd;border-radius:10px;font-size:15px;background:#ffffff}
+textarea{min-height:110px}
+.box{background:#fff;padding:14px;border-radius:12px;line-height:1.8;font-size:15px}
+.box a{color:#2563eb;font-weight:bold;text-decoration:none}
+.branch{background:#ffffff;border-radius:14px;padding:16px;margin:12px 0;line-height:1.8}
+.branch a{color:#14532d;font-weight:bold;text-decoration:none}
+.btn{display:block;text-align:center;background:#16a34a;color:#fff;padding:14px;border-radius:12px;text-decoration:none;font-weight:bold;margin:10px 0}
+.btn-blue{display:block;text-align:center;background:#2563eb;color:#fff;padding:14px;border-radius:12px;text-decoration:none;font-weight:bold;margin:10px 0}
+.btn-giving{display:block;text-align:center;background:#f59e0b;color:#7c2d12;padding:15px;border-radius:12px;text-decoration:none;font-weight:900;margin:10px 0;border:3px solid #fbbf24;font-size:17px}
+button{width:100%;padding:17px;background:#16a34a;color:#fff;border:none;border-radius:12px;font-size:18px;font-weight:bold;margin-top:20px;cursor:pointer}
+.note{font-size:13px;color:#666;text-align:center}
+.footer{background:linear-gradient(180deg,#065f46,#059669,#10b981);color:#fff;padding:24px 16px;text-align:center;border-radius:18px;margin-top:24px;line-height:1.9;font-size:14px;border:3px solid #fbbf24}
+.footer a{color:#fef08a;text-decoration:none;font-weight:bold}
+.footer .gold{color:#fef08a;font-weight:bold}
+</style>
+</head>
+<body>
+<div class="top">
+<h1>✨ <b>SKCC KENYA</b> ✨</h1>
+<div class="sub">SUPERNATURAL KINGDOM COMMUNITY CHURCH – KENYA</div>
+<div style="font-size:28px;font-weight:bold;margin-top:14px">CONTACT US</div>
+<p style="font-size:16px">We Would Love To Hear From You<br>You Are Not A Visitor. You Are Family.</p>
+<p class="verse">Love, Light, Life — A City On A Hill – Matthew 5:14-16</p>
+</div>
+
+<div class="wrap"><div class="card">
+
+<div class="sec sec-blue">
+<h2 class="s-blue">📍 Church Office – Nairobi</h2>
+<div class="box center">
+<b>Email:</b> info@skcckenya.org<br>
+<b>Phone:</b> +254 723 478 737 / +254 712 552 300<br>
+<b>Service Times:</b> Sunday • 9:00 AM — All Branches<br><br>
+We respond within 24 hours • All are welcome
+</div>
+</div>
+
+<div class="sec sec-green">
+<h2 class="s-green">Meet Your Branch Family — Contact Your Nearest Church</h2>
+<div class="box center">Choose your branch. Call, WhatsApp, or just walk in on Sunday. We are waiting for you.</div>
+
+<div class="branch">
+<b>⭐ NATIONAL HEADQUARTERS</b><br>
+<b>1. NAIROBI HQ</b><br>
+Bishop Fred Cheptei<br>
+<b>Phone:</b> +254 723 478 737<br><br>
+<i>“Welcome Home, You Are Loved Here.”</i><br>
+“Karibu to Supernatural Kingdom Community Church – Kenya, Nairobi HQ. You are not a visitor, you are family. Come and experience Love, Light and Life.”<br>
+<a href="tel:+254723478737">📞 Call Nairobi HQ</a> | <a href="https://skcckenya.org/nairobi-church/">Visit Nairobi Page →</a>
+</div>
+
+<div class="branch">
+<b>2. ELDORET CHURCH</b><br>
+Rev. Charles Cheptei<br>
+<b>Phone:</b> +254 721 877 600<br><br>
+<i>“Karibu Sana, Come And Shine With Us.”</i><br>
+“Welcome to Eldoret. We are a City on a Hill — your light is needed here. Come worship, grow and shine with us.”<br>
+<a href="tel:+254721877600">📞 Call Eldoret</a> | <a href="https://skcckenya.org/eldoret-church/">Visit Eldoret Page →</a>
+</div>
+
+<div class="branch">
+<b>3. CHWELE CHURCH</b><br>
+Rev. Stephen Aura<br>
+<b>Phone:</b> +254 703 818 445<br><br>
+<i>“Welcome, You Are Family Here.”</i><br>
+“Karibu to Chwele. Here, everyone is known, everyone is loved, everyone belongs. We can’t wait to meet you.”<br>
+<a href="tel:+254703818445">📞 Call Chwele</a> | <a href="https://skcckenya.org/chwele-church/">Visit Chwele Page →</a>
+</div>
+
+<div class="branch">
+<b>4. NYAKEHOMO CHURCH</b><br>
+Pastor Bonface Mwita<br>
+<b>Phone:</b> +254 112 288 487<br><br>
+<i>“Welcome, Your Light Is Welcome Here.”</i><br>
+“Karibu to Nyakehomo. No matter where you are coming from, your light has a home here. Come and be part of what God is doing.”<br>
+<a href="tel:+254112288487">📞 Call Nyakehomo</a> | <a href="https://skcckenya.org/nyakehomo-church/">Visit Nyakehomo Page →</a>
+</div>
+</div>
+
+<div class="sec sec-orange">
+<h2 class="s-orange">What Can We Help You With?</h2>
+<div class="box center">
+🙏 Prayer Request | 👶 Join Kids / Youth | 🏠 Visit A Branch | ❤️ Give / Partner | 🤝 Serve / Volunteer | 💧 Water Project<br><br>
+Just call your nearest branch above, or email us. We will get back to you within 24 hours.
+</div>
+</div>
+
+<div class="sec sec-yellow">
+<h2 class="s-yellow">Come This Sunday — 9:00 AM</h2>
+<div class="box center">
+<b>Nairobi • Eldoret • Chwele • Nyakehomo</b><br>
+There is a seat for you. There is a family for you.<br><br>
+<a href="tel:+254723478737" class="btn">📞 Call Us Now</a>
+<a href="https://skcckenya.org/giving/" class="btn-giving">❤️ Giving / Partnering →</a><br>
+🔒 Your privacy matters to us. <a href="https://skcckenya.org/privacy-policy/">Read Our Privacy Policy Please</a>
+</div>
+</div>
+
+<div class="sec sec-teal">
+<h2 class="s-teal">💬 🙏 💬 Send Us a WhatsApp Message</h2>
+<div class="box center">We Are Here To Pray With You, Help You, And Answer You.<br><br><i>“Call To Me And I Will Answer You.”<br>— Jeremiah 33:3</i></div>
+<div style="background:#fff;padding:14px;border-radius:12px;margin-top:12px">
+<form id="waForm">
+<label>Name *</label>
+<input id="waName" placeholder="Your full name" required>
+<label>Phone *</label>
+<input id="waPhone" placeholder="+254 7xx xxx xxx" required>
+<label>Which Branch? *</label>
+<select id="waBranch" required>
+<option value="">— Select Branch —</option>
+<option>Nairobi Church HQ - Bishop Fred Cheptei</option>
+<option>Eldoret Church - Rev. Charles Cheptei</option>
+<option>Chwele Church - Rev. Stephen Aura</option>
+<option>Nyakehomo Church - Pastor Bonface Mwita</option>
+<option>Other</option>
+</select>
+<label>Message *</label>
+<textarea id="waMessage" placeholder="How can we help you?" required></textarea>
+<button type="submit">Send Message 💬</button>
+<p class="note">This will open WhatsApp to <b>SKCC KENYA</b> – +254 723 478 737<br>Privacy: <a href="https://skcckenya.org/privacy-policy/" target="_blank">skcckenya.org/privacy-policy/</a></p>
+</form>
+</div>
+</div>
+
+<div class="sec sec-pink">
+<h2 class="s-pink"><b>SKCC KENYA</b> Branches – Call Or WhatsApp</h2>
+<div class="branch"><b>Nairobi Headquarters – Bishop Fred Cheptei: +254 723 478 737</b><br><a href="tel:+254723478737">📞 Call Nairobi</a> | <a href="https://wa.me/254723478737">💬 WhatsApp Nairobi</a></div>
+<div class="branch"><b>Eldoret Church – Rev. Charles Cheptei: +254 721 877 600</b><br><a href="tel:+254721877600">📞 Call Eldoret</a> | <a href="https://wa.me/254721877600">💬 WhatsApp Eldoret</a></div>
+<div class="branch"><b>Chwele Church – Rev. Stephen Aura: +254 703 818 445</b><br><a href="tel:+254703818445">📞 Call Chwele</a> | <a href="https://wa.me/254703818445">💬 WhatsApp Chwele</a></div>
+<div class="branch"><b>Nyakehomo Church – Pastor Bonface Mwita: +254 112 288 487</b><br><a href="tel:+254112288487">📞 Call Nyakehomo</a> | <a href="https://wa.me/254112288487">💬 WhatsApp Nyakehomo</a></div>
+<p class="center"><b>Email:</b> bishop@skcckenya.org | info@skcckenya.org</p>
+</div>
+
+<div class="footer">
+<b>✨ SUPERNATURAL KINGDOM COMMUNITY CHURCH – KENYA ✨</b><br>
+<span class="gold"><b>SKCC KENYA</b> | Reg. No: RSOCR-7ATDPBB | SKCCT Reg. No: TPS-6PCVBA</span><br>
+info@skcckenya.org | info@skcctrust.org<br><br>
+Nairobi +254 723 478 737 | Eldoret +254 721 877 600 | Chwele +254 703 818 445 | Nyakehomo +254 112 288 487<br><br>
+<a href="https://skcckenya.org/privacy-policy/" target="_blank">Privacy Policy – skcckenya.org/privacy-policy/</a><br>
+<a href="https://skcckenya.org/">← Back To Home</a> | <a href="https://skcckenya.org/about/">About Us</a> | <a href="https://skcckenya.org/giving/">Giving / Partnering</a>
+</div>
+
+</div></div>
+<script>
+document.getElementById('waForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  var name = document.getElementById('waName').value.trim();
+  var phone = document.getElementById('waPhone').value.trim();
+  var branch = document.getElementById('waBranch').value;
+  var msg = document.getElementById('waMessage').value.trim();
+  var text = "Hello SKCC KENYA 🙏%0A%0A*Name:* " + encodeURIComponent(name) + "%0A*Phone:* " + encodeURIComponent(phone) + "%0A*Branch:* " + encodeURIComponent(branch) + "%0A*Message:* " + encodeURIComponent(msg);
+  window.open("https://wa.me/254723478737?text=" + text, "_blank");
+});
+</script>
+</body>
+</html>
