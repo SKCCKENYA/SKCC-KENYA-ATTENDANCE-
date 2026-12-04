@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SKCC KENYA - Wedding Application Form</title>
+<style>
+*{box-sizing:border-box;font-family:Arial,sans-serif}
+body{margin:0;background:#065f46;padding:0}
+.top{background:linear-gradient(180deg,#065f46,#059669,#10b981);color:#fff;padding:32px 16px;text-align:center}
+.top h1{margin:0;font-size:32px}
+.top .sub{font-weight:bold;letter-spacing:1px;margin:8px 0}
+.top .verse{color:#fef08a;font-weight:bold;font-size:14px;margin:6px 0}
+.top .wed-title{font-size:26px;margin-top:14px;line-height:1.3}
+.wrap{padding:14px}
+.card{background:#fff;width:100%;border-radius:22px;padding:18px;box-shadow:0 15px 40px rgba(0,0,0,.3)}
+.center{text-align:center}
+.sec{padding:16px;border-radius:18px;margin-top:24px}
+.sec1{background:#dcfce7}.sec2{background:#fce7f3}.sec3{background:#dbeafe}.sec4{background:#f3e8ff}.sec5{background:#fef9c3}.sec6{background:#ccfbf1}.sec7{background:#e0f2fe}.sec8{background:#ffe4e6}.sec9{background:#f1f5f9}
+h2{padding:14px;border-radius:14px;font-size:18px;margin:0 0 14px;color:#fff}
+.s1{background:#16a34a}.s2{background:#db2777}.s3{background:#2563eb}.s4{background:#9333ea}.s5{background:#ca8a04}.s6{background:#0d9488}.s7{background:#0284c7}.s8{background:#be123c}.s9{background:#475569}
+label{display:block;font-weight:bold;margin:14px 0 6px;font-size:14px}
+input,select,textarea{width:100%;padding:13px;border:1.5px solid #ddd;border-radius:10px;font-size:15px;background:#ffffff}
+textarea{min-height:70px}
+.pay{background:#ffffff;border:2px solid #ca8a04;padding:16px;border-radius:14px;margin:18px 0;line-height:1.7}
+button{width:100%;padding:17px;background:#16a34a;color:#fff;border:none;border-radius:12px;font-size:18px;font-weight:bold;margin-top:20px;cursor:pointer}
+.note{font-size:13px;color:#666;text-align:center}
+.office{background:#f1f5f9;border:2px dashed #475569;padding:16px;border-radius:14px}
+</style>
+</head>
+<body>
+<div class="top">
+<h1>✨ SKCC KENYA ✨</h1>
+<div class="sub">SUPERNATURAL KINGDOM COMMUNITY CHURCH - KENYA</div>
+<div class="verse">LOVE • LIGHT • LIFE - MATTHEW 5:14 - 16</div>
+<div class="wed-title">💍 🤍 💍<br>Wedding Application Form<br><span style="font-size:16px">BY INVITATION ONLY</span></div>
+<p class="center">This form is BY INVITATION ONLY. Only for couples who have already inquired, met Pastor, and been approved to proceed. Fill HONESTLY and COMPLETELY.</p>
+<p class="center"><b>Wedding Office:</b> bishop@skcckenya.org | info@skcckenya.org | Nairobi: +254 723 478 737</p>
+</div>
+<div class="wrap"><div class="card">
+
+<form action="https://formsubmit.co/info@skcckenya.org" method="POST" enctype="multipart/form-data">
+<input type="hidden" name="_cc" value="skcckenya23@gmail.com">
+<input type="hidden" name="_subject" value="💍 NEW SKCC KENYA Wedding Application Submitted">
+<input type="hidden" name="_template" value="table">
+<input type="hidden" name="_captcha" value="false">
+<input type="hidden" name="_next" value="https://attendance.skcckenya.org/skcc_kenya_weddings.html?submitted=true">
+
+<div class="sec sec1">
+<h2 class="s1">SECTION 1 — WEDDING DETAILS 💚</h2>
+<label>Proposed Wedding Date *</label><input type="date" name="Proposed_Wedding_Date" required>
+<label>Proposed Wedding Venue / Branch *</label><select name="Branch" required><option value="">— Select Branch —</option><option>Nairobi Church</option><option>Eldoret Church</option><option>Chwele Church</option><option>Nyakehomo Church</option><option>Other</option></select>
+<label>Have You Completed Premarital Counselling? *</label><select name="Premarital_Counselling" required><option value="">— Select —</option><option>Yes - Completed</option><option>In Progress</option><option>Not Yet Started</option></select>
+<label>Pastor Who Is Guiding You *</label><input name="Pastor_Guiding_You" placeholder="Pastor Name" required>
+<label>Date of Application *</label><input type="date" name="Date_of_Application" required>
+</div>
+
+<div class="sec sec2">
+<h2 class="s2">SECTION 2 — BRIDE DETAILS 💗</h2>
+<label>Bride Full Names (As On ID) *</label><input name="Bride_Full_Names" required>
+<label>Bride Date of Birth *</label><input type="date" name="Bride_DOB" required>
+<label>Bride ID / Passport No *</label><input name="Bride_ID" required>
+<label>Bride Phone *</label><input name="Bride_Phone" placeholder="+254..." required>
+<label>Bride Email *</label><input type="email" name="Bride_Email" required>
+<label>Bride County *</label><select name="Bride_County" class="county" data-target="bride_sub" required><option value="">— Select County —</option></select>
+<label>Bride Sub-County / Town *</label><select name="Bride_Town" id="bride_sub" required><option value="">— Select Sub-County / Town —</option></select>
+<label>Bride Occupation *</label><input name="Bride_Occupation" required>
+<label>Bride Marital Status *</label><select name="Bride_Marital_Status" required><option value="">— Select —</option><option>Single - Never Married</option><option>Widowed</option><option>Divorced</option></select>
+<label>Bride Born-Again? *</label><select name="Bride_Born_Again" required><option value="">— Select —</option><option>Yes</option><option>No</option></select>
+<label>Bride Baptized By Immersion? *</label><select name="Bride_Baptized" required><option value="">— Select —</option><option>Yes</option><option>No</option></select>
+</div>
+
+<div class="sec sec3">
+<h2 class="s3">SECTION 3 — GROOM DETAILS 💙</h2>
+<label>Groom Full Names (As On ID) *</label><input name="Groom_Full_Names" required>
+<label>Groom Date of Birth *</label><input type="date" name="Groom_DOB" required>
+<label>Groom ID / Passport No *</label><input name="Groom_ID" required>
+<label>Groom Phone *</label><input name="Groom_Phone" placeholder="+254..." required>
+<label>Groom Email *</label><input type="email" name="Groom_Email" required>
+<label>Groom County *</label><select name="Groom_County" class="county" data-target="groom_sub" required><option value="">— Select County —</option></select>
+<label>Groom Sub-County / Town *</label><select name="Groom_Town" id="groom_sub" required><option value="">— Select Sub-County / Town —</option></select>
+<label>Groom Occupation *</label><input name="Groom_Occupation" required>
+<label>Groom Marital Status *</label><select name="Groom_Marital_Status" required><option value="">— Select —</option><option>Single - Never Married</option><option>Widowed</option><option>Divorced</option></select>
+<label>Groom Born-Again? *</label><select name="Groom_Born_Again" required><option value="">— Select —</option><option>Yes</option><option>No</option></select>
+<label>Groom Baptized By Immersion? *</label><select name="Groom_Baptized" required><option value="">— Select —</option><option>Yes</option><option>No</option></select>
+</div>
+
+<div class="sec sec4">
+<h2 class="s4">SECTION 4 — PARENTS / GUARDIANS 💗</h2>
+<p>Fill Carefully – This Part Is For Church Records.</p>
+<label>Do You Have Parental Blessing / Consent? *</label><select name="Parental_Blessing" required><option value="">— Select —</option><option>Yes - Both Families</option><option>Yes - One Family</option><option>No</option><option>Parents Deceased / Unavailable</option></select>
+<label>Bride Father — Full Name *</label><input name="Bride_Father_Name" placeholder="e.g. John Kamau" required>
+<label>Bride Father Phone</label><input name="Bride_Father_Phone" placeholder="+254...">
+<label>Bride Father County</label><select name="Bride_Father_County" class="county" data-target="bf_sub"><option value="">— Select County —</option></select>
+<label>Bride Father Sub-County / Town</label><select name="Bride_Father_Town" id="bf_sub"><option value="">— Select Sub-County / Town —</option></select>
+<label>Bride Mother — Full Name *</label><input name="Bride_Mother_Name" placeholder="e.g. Mary Kamau" required>
+<label>Bride Mother Phone</label><input name="Bride_Mother_Phone" placeholder="+254...">
+<label>Bride Mother County</label><select name="Bride_Mother_County" class="county" data-target="bm_sub"><option value="">— Select County —</option></select>
+<label>Bride Mother Sub-County / Town</label><select name="Bride_Mother_Town" id="bm_sub"><option value="">— Select Sub-County / Town —</option></select>
+<label>Groom Father — Full Name *</label><input name="Groom_Father_Name" placeholder="e.g. Peter Otieno" required>
+<label>Groom Father Phone</label><input name="Groom_Father_Phone" placeholder="+254...">
+<label>Groom Father County</label><select name="Groom_Father_County" class="county" data-target="gf_sub"><option value="">— Select County —</option></select>
+<label>Groom Father Sub-County / Town</label><select name="Groom_Father_Town" id="gf_sub"><option value="">— Select Sub-County / Town —</option></select>
+<label>Groom Mother — Full Name *</label><input name="Groom_Mother_Name" placeholder="e.g. Grace Otieno" required>
+<label>Groom Mother Phone</label><input name="Groom_Mother_Phone" placeholder="+254...">
+<label>Groom Mother County</label><select name="Groom_Mother_County" class="county" data-target="gm_sub"><option value="">— Select County —</option></select>
+<label>Groom Mother Sub-County / Town</label><select name="Groom_Mother_Town" id="gm_sub"><option value="">— Select Sub-County / Town —</option></select>
+<label>If Parents Deceased / Unavailable, Who Is Your Guardian? (Optional)</label><textarea name="Guardian_Details" placeholder="Guardian Name, Relationship, Phone, County, Sub-County"></textarea>
+</div>
+
+<div class="sec sec5">
+<h2 class="s5">SECTION 5 — WITNESSES (BEST MAN & BEST LADY) 💛</h2>
+<p>Fill Carefully – This Part Is For Church Records. Witnesses must be 18+ and bring original ID to wedding.</p>
+<label>Best Man — Full Name *</label><input name="Best_Man_Name" required>
+<label>Best Man ID *</label><input name="Best_Man_ID" required>
+<label>Best Man Phone *</label><input name="Best_Man_Phone" required>
+<label>Best Man County *</label><select name="Best_Man_County" class="county" data-target="bestman_sub" required><option value="">— Select County —</option></select>
+<label>Best Man Sub-County *</label><select name="Best_Man_Town" id="bestman_sub" required><option value="">— Select Sub-County —</option></select>
+<label>Best Man Occupation *</label><input name="Best_Man_Occupation" required>
+<label>Best Lady — Full Name *</label><input name="Best_Lady_Name" required>
+<label>Best Lady ID *</label><input name="Best_Lady_ID" required>
+<label>Best Lady Phone *</label><input name="Best_Lady_Phone" required>
+<label>Best Lady County *</label><select name="Best_Lady_County" class="county" data-target="bestlady_sub" required><option value="">— Select County —</option></select>
+<label>Best Lady Sub-County *</label><select name="Best_Lady_Town" id="bestlady_sub" required><option value="">— Select Sub-County —</option></select>
+<label>Best Lady Occupation *</label><input name="Best_Lady_Occupation" required>
+</div>
+
+<div class="sec sec6">
+<h2 class="s6">SECTION 6 — PASTORS 💚</h2>
+<p>Fill Carefully – This Part Is For Church Records.</p>
+<label>Name of Pastor Who Will Officiate Wedding *</label><input name="Officiating_Pastor" required>
+<label>Branch Pastor Name *</label><input name="Branch_Pastor" required>
+<label>Church Where Counselling Was Done</label><input name="Counselling_Church" placeholder="e.g. SKCC KENYA Nairobi">
+</div>
+
+<div class="sec sec7">
+<h2 class="s7">SECTION 7 — DOCUMENT UPLOADS 💙</h2>
+<p>Fill Carefully – This Part Is For Church Records.<br>⚠️ Each file MAX 2MB. If file is too big, send via WhatsApp to +254 723 478 737 after submitting, with your names.</p>
+<label>Bride ID — Max 2MB</label><input type="file" name="Bride_ID_File">
+<label>Groom ID — Max 2MB</label><input type="file" name="Groom_ID_File">
+<label>Bride Birth Certificate — Max 2MB</label><input type="file" name="Bride_Birth_Cert">
+<label>Groom Birth Certificate — Max 2MB</label><input type="file" name="Groom_Birth_Cert">
+<label>Bride Passport Photo — Max 2MB</label><input type="file" name="Bride_Passport_Photo">
+<label>Groom Passport Photo — Max 2MB</label><input type="file" name="Groom_Passport_Photo">
+<label>Best Man ID — Max 2MB</label><input type="file" name="Best_Man_ID_File">
+<label>Best Lady ID — Max 2MB</label><input type="file" name="Best_Lady_ID_File">
+<label>Parental Consent Letter — Max 2MB</label><input type="file" name="Parental_Consent_Letter">
+<label>✅ PASTOR’S LETTER / RECOMMENDATION LETTER * — Max 2MB</label><input type="file" name="Pastor_Letter">
+<p class="note">Letter from your Pastor confirming you are members, counselled and approved. If you don’t have it now, send later via WhatsApp to +254 723 478 737.</p>
+<label>If Widowed – Death Certificate / If Divorced – Decree / If Single – Affidavit / If Foreigner – No Impediment — Max 2MB</label><input type="file" name="Other_Document">
+</div>
+
+<div class="sec sec8">
+<h2 class="s8">SECTION 8 — DECLARATION & SIGNATURES 💍</h2>
+<p>Fill Carefully – This Part Is For Church Records.</p>
+<label><input type="checkbox" name="Declaration" required style="width:auto"> We declare that all information given is TRUE. We understand 21 Days Notice + 3 Sundays Banns are required by law. *</label>
+<label>Anything Else Pastor Should Know? (Optional)</label><textarea name="Anything_Else_Pastor_Should_Know" placeholder="Write here..."></textarea>
+<p><b>✍️ ELECTRONIC SIGNATURES — Type Your Full Name As Signature</b><br>By typing your full name below, you sign this form electronically.</p>
+<label>Bride — Type Full Name As Signature *</label><input name="Bride_Signature" placeholder="Type Bride Full Name As Signature" required>
+<label>Bride Signature Date *</label><input type="date" name="Bride_Signature_Date" required>
+<label>Groom — Type Full Name As Signature *</label><input name="Groom_Signature" placeholder="Type Groom Full Name As Signature" required>
+<label>Groom Signature Date *</label><input type="date" name="Groom_Signature_Date" required>
+<label>Best Man — Type Full Name As Signature *</label><input name="Best_Man_Signature" placeholder="Type Best Man Full Name As Signature" required>
+<label>Best Man Signature Date *</label><input type="date" name="Best_Man_Signature_Date" required>
+<label>Best Lady — Type Full Name As Signature *</label><input name="Best_Lady_Signature" placeholder="Type Best Lady Full Name As Signature" required>
+<label>Best Lady Signature Date *</label><input type="date" name="Best_Lady_Signature_Date" required>
+
+<div class="pay">
+<b>💍 Wedding Commitment Fee & Payment Guide</b><br><br>
+Dear Beloved Couple, thank you for choosing SUPERNATURAL KINGDOM COMMUNITY CHURCH – KENYA to walk with you on this beautiful journey. To help us serve you well and prepare excellently for your special day, kindly note the following payment guide:<br><br>
+<b>1. Commitment Fee — KES 5,000</b><br>Kindly pay a Commitment Fee of KES 5,000 when submitting this Application Form.<br><b>Paybill: 247247 | Account: 652678</b><br>This confirms your booking and allows us to begin preparations with you. Your application will be approved after this commitment fee is received. We truly appreciate your understanding.<br><br>
+<b>2. Balance Payment — 7 Days Before Your Wedding Day</b><br>Kindly settle the remaining balance at least 7 Days Before Your Wedding Day.<br>This helps us avoid any last-minute inconveniences amongst ourselves, especially with the Officiating Minister’s preparations, travel, and arrangements for your day. Thank you so much for your cooperation.<br><br>
+<b>3. Total Contribution — Please Note</b><br>There is no fixed amount. The minimum contribution is <b>KES 15,000</b>.<br>The final amount may vary kindly and fairly, based on the specific requirements and preparations needed for your wedding and the geographical coverage / location of the wedding venue. We will discuss this with you lovingly and transparently, and agree together before your day.<br><br>
+Thank you for your love, honour, and understanding. We are praying with you and we cannot wait to celebrate you. 🤍
+</div>
+
+<label>Have You Paid The Commitment Fee Of KES 5,000? *</label><select name="Paid_Commitment_Fee" required><option value="">— Select —</option><option>Yes - Paid</option><option>No - Will Pay Now</option><option>Will Pay Later</option></select>
+<label>M-Pesa Transaction Code / Reference *</label><input name="Mpesa_Code" placeholder="e.g. QK12345678 - From Paybill 247247 Account 652678" required>
+<label>Amount Paid (KES)</label><input name="Amount_Paid" placeholder="e.g. 5000">
+<p class="note">Paybill: 247247 | Account: 652678 | Minimum Total: KES 15,000 | Balance: 7 Days Before Wedding</p>
+
+<button type="submit">💍 SUBMIT WEDDING APPLICATION →</button>
+<p class="note">After submit, you will get confirmation email + go to Thank You page.<br>Also send WhatsApp follow-up to +254 723 478 737 saying: “We have submitted Wedding Application – [Bride & Groom Names]”</p>
+</div>
+</form>
+
+<div class="office" style="margin-top:26px">
+<h2 class="s9">SECTION 9 — FOR CHURCH OFFICE USE ONLY 🔒</h2>
+<p>Couple: DO NOT FILL THIS SECTION. For Pastor / Wedding Office Only.<br>Fill Carefully – This Part Is For Church Records.</p>
+<label>Registrar’s Certificate Number * — For Office Use</label><input placeholder="e.g. REG / 2026 / 001 - To be filled by Office">
+<label>Church Register Entry Number * — For Office Use</label><input placeholder="e.g. SKCC / WED / 2026 / 001 - To be filled by Office">
+<label>Certificate Number * — For Office Use</label><input placeholder="e.g. CERT / SKCCKENYA / 2026 / 001 - To be filled by Office">
+<label>Date Certificate Issued — For Office Use</label><input type="date">
+<label>Approved By Pastor — Name & Signature — For Office Use</label><input placeholder="Pastor Name + Signature">
+<label>Office Remarks (Optional)</label><textarea placeholder="Office remarks only..."></textarea>
+<p><b>NOTE:</b> A fine of 5,000 KES will be imposed for Failing to keep time before the ceremony commences, as determined by the Officiating Minister.</p>
+</div>
+</div></div>
+<script>
+const DATA={
+"Mombasa":["Changamwe","Jomvu","Kisauni","Likoni","Mvita","Nyali"],
+"Kwale":["Kinango","Lunga Lunga","Matuga","Msambweni"],
+"Kilifi":["Ganze","Kaloleni","Kilifi North","Kilifi South","Magarini","Malindi","Rabai"],
+"Tana River":["Bura","Galole","Garsen"],
+"Lamu":["Lamu East","Lamu West"],
+"Taita-Taveta":["Mwatate","Taveta","Voi","Wundanyi"],
+"Garissa":["Balambala","Dadaab","Fafi","Garissa Township","Hulugho","Ijara","Lagdera"],
+"Wajir":["Eldas","Habasswein","Tarbaj","Wajir East","Wajir North","Wajir South","Wajir West"],
+"Mandera":["Banissa","Lafey","Mandera East","Mandera North","Mandera South","Mandera West"],
+"Marsabit":["Laisamis","Moyale","North Horr","Saku"],
+"Isiolo":["Garbatulla","Isiolo","Merti"],
+"Meru":["Buuri","Igembe Central","Igembe North","Igembe South","Imenti Central","Imenti North","Imenti South","Tigania East","Tigania West"],
+"Tharaka-Nithi":["Chuka","Maara","Tharaka"],
+"Embu":["Manyatta","Mbeere North","Mbeere South","Runyenjes"],
+"Kitui":["Ikutha","Katulani","Kisasi","Kitui Central","Kitui East","Kitui Rural","Kitui South","Kitui West","Kyuso","Masinga","Mumoni","Mutitu","Mutomo","Tseikuru"],
+"Machakos":["Athi River","Kangundo","Kasinga","Kathiani","Machakos Town","Masinga","Matungulu","Mavoko","Mwala","Yatta"],
+"Makueni":["Kaiti","Kibwezi East","Kibwezi West","Kilungu","Makueni","Mbooni"],
+"Nyandarua":["Kinangop","Kipipiri","Ndaragwa","Ol Joro Orok","Ol Kalou"],
+"Nyeri":["Kieni East","Kieni West","Mathira East","Mathira West","Mukurweini","Nyeri Town","Othaya","Tetu"],
+"Kirinyaga":["Gichugu","Kirinyaga Central","Kirinyaga East","Kirinyaga West","Mwea East","Mwea West"],
+"Murang'a":["Gatanga","Kandara","Kangema","Kigumo","Kiharu","Mathioya","Murang'a South"],
+"Kiambu":["Gatundu North","Gatundu South","Githunguri","Juja","Kabete","Kiambaa","Kiambu","Kikuyu","Limuru","Lari","Ruiru","Thika Town"],
+"Turkana":["Loima","Turkana Central","Turkana East","Turkana North","Turkana South","Turkana West"],
+"West Pokot":["Kacheliba","Kapenguria","Kipkomo","Pokot Central","Pokot North","Pokot South"],
+"Samburu":["Samburu Central","Samburu East","Samburu North"],
+"Trans Nzoia":["Cherangany","Endebess","Kiminini","Kwanza","Saboti"],
+"Uasin Gishu":["Ainabkoi","Kapseret","Kesses","Moiben","Soy","Turbo"],
+"Elgeyo-Marakwet":["Keiyo North","Keiyo South","Marakwet East","Marakwet West"],
+"Nandi":["Aldai","Chesumei","Emgwen","Mosop","Nandi Hills","Tinderet"],
+"Baringo":["Baringo Central","Baringo North","Baringo South","Eldama Ravine","Mogotio","Tiaty"],
+"Laikipia":["Laikipia Central","Laikipia East","Laikipia North","Laikipia West","Nyahururu"],
+"Nakuru":["Bahati","Gilgil","Kuresoi North","Kuresoi South","Molo","Naivasha","Nakuru East","Nakuru North","Nakuru West","Njoro","Rongai","Subukia"],
+"Narok":["Narok East","Narok North","Narok South","Narok West","Trans Mara East","Trans Mara West"],
+"Kajiado":["Kajiado Central","Kajiado East","Kajiado North","Kajiado South","Kajiado West","Loitokitok"],
+"Kericho":["Ainamoi","Belgut","Bureti","Kipkelion East","Kipkelion West","Sigowet/Soin"],
+"Bomet":["Bomet Central","Bomet East","Chepalungu","Konoin","Sotik"],
+"Kakamega":["Butere","Ikolomani","Khwisero","Likuyani","Lugari","Lurambi","Malava","Matungu","Mumias East","Mumias West","Navakholo","Shinyalu"],
+"Vihiga":["Emuhaya","Hamisi","Luanda","Sabatia","Vihiga"],
+"Bungoma":["Bumula","Bungoma Central","Bungoma East","Bungoma North","Bungoma South","Bungoma West","Cheptais","Kanduyi","Kimilili","Mt Elgon","Sirisia","Tongaren","Webuye East","Webuye West"],
+"Busia":["Budalangi","Butula","Funyula","Matayos","Nambale","Teso North","Teso South"],
+"Siaya":["Alego Usonga","Bondo","Gem","Rarieda","Ugenya","Ugunja"],
+"Kisumu":["Kisumu Central","Kisumu East","Kisumu West","Muhoroni","Nyakach","Nyando","Seme"],
+"Homa Bay":["Homa Bay Town","Kabondo Kasipul","Karachuonyo","Kasipul","Mbita","Ndhiwa","Rangwe","Suba North","Suba South"],
+"Migori":["Awendo","Kuria East","Kuria West","Migori East","Migori West","Nyatike","Rongo","Suna East","Suna West","Uriri"],
+"Kisii":["Bobasi","Bonchari","Bomachoge Borabu","Bomachoge Chache","Kitutu Chache North","Kitutu Chache South","Nyaribari Chache","Nyaribari Masaba","South Mugirango"],
+"Nyamira":["Borabu","Manga","Masaba North","Nyamira North","Nyamira South"],
+"Nairobi":["Dagoretti North","Dagoretti South","Embakasi Central","Embakasi East","Embakasi North","Embakasi South","Embakasi West","Kamukunji","Kasarani","Kibra","Langata","Makadara","Mathare","Roysambu","Ruaraka","Starehe","Westlands"]
+};
+const counties=Object.keys(DATA).sort();
+document.querySelectorAll('select.county').forEach(sel=>{
+  counties.forEach(c=>{let o=document.createElement('option');o.value=c;o.textContent=c;sel.appendChild(o);});
+  sel.addEventListener('change',function(){
+    let target=document.getElementById(this.dataset.target);
+    target.innerHTML='<option value="">— Select Sub-County / Town —</option>';
+    if(DATA[this.value]){ DATA[this.value].forEach(s=>{let o=document.createElement('option');o.value=s;o.textContent=s;target.appendChild(o);}); }
+    let other=document.createElement('option');other.value='Other';other.textContent='Other';target.appendChild(other);
+  });
+});
+if(window.location.search.includes('submitted=true')){alert('✅ Thank You! Your SKCC KENYA Wedding Application has been submitted officially to info@skcckenya.org and skcckenya23@gmail.com. Please also send WhatsApp to +254 723 478 737.');}
+</script>
+</body>
+</html>
